@@ -22,9 +22,9 @@
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | **[Sahi Pick](https://github.com/Rajeev-72/sahi-pick-ml)** | India-first food label analyzer with exact Nutri-Score 2023 calculation, lazy-loaded in-browser NOVA ML classifier, `INS`/`E` additive scanner, barcode scanning, and CI tests. | JavaScript · Python · scikit-learn | [Live Demo](https://sahi-pick-ml-ml.vercel.app/) · [Repo](https://github.com/Rajeev-72/sahi-pick-ml) |
-| **[AssistAI](https://github.com/Rajeev-72/assist-ai)** | Full-stack MERN e-commerce & customer support platform with AI chat (Gemini + Groq fallback), order tracking, threaded support tickets, and role-based admin dashboard. | React · Node.js · Express · MongoDB | [Repo](https://github.com/Rajeev-72/assist-ai) |
+| **[AssistAI](https://github.com/Rajeev-72/assist-ai)** | Full-stack MERN e-commerce & customer support platform with AI chat (Gemini + Groq fallback), 32-product catalog, order tracking, threaded support tickets, and RBAC admin dashboard. | React · Node.js · Express · MongoDB | [Live Demo](https://assist-ai-frontend-6juh.onrender.com/) · [Repo](https://github.com/Rajeev-72/assist-ai) |
+| **[Gold Price Prediction](https://github.com/Rajeev-72/Gold_price_prediction)** | Leak-free GLD return estimator & multi-horizon forecaster (`1d`–`21d`) with live Yahoo Finance quotes, India 24K/22K/18K calculator, 80% uncertainty bands, and CI tests. | Python · scikit-learn · Streamlit | [Live Demo](https://goldpriceprediction-6zpgmuuuuut5xshs5v2hsk.streamlit.app/) · [Repo](https://github.com/Rajeev-72/Gold_price_prediction) |
 | **[Employee Attrition System](https://github.com/Rajeev-72/employee-attrition-system)** | Predicts employee churn using supervised machine learning models and data preprocessing. | Python · ML | [Repo](https://github.com/Rajeev-72/employee-attrition-system) |
-| **[Gold Price Prediction](https://github.com/Rajeev-72/Gold_price_prediction)** | Forecasts gold prices using regression and ML modeling pipelines. | Python · ML | [Repo](https://github.com/Rajeev-72/Gold_price_prediction) |
 | **[LeetCode Practice](https://github.com/Rajeev-72/LeetCode_question_practice)** | Structured solutions to coding interview and DSA problems. | Python · DSA | [Repo](https://github.com/Rajeev-72/LeetCode_question_practice) |
 
 ---

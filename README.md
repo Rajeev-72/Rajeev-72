@@ -1,41 +1,56 @@
 # Hi, I'm Rajeev Mangal 👋
 
-🎓 BCA Student | 🤖 AI/ML Enthusiast | 💻 Python Developer
+**BCA Student · AI/ML & Python Developer · Building practical web + ML products**
 
-## 🚀 About Me
-- 🔭 Currently working on **AI-powered products**
-- 🌱 Learning **Machine Learning**, **Data Science**, and **DSA**
-- 💡 Interested in building real-world AI applications
-- 📫 Reach me at: rajeevmangal1510@gmail.com
+[![Portfolio](https://img.shields.io/badge/Portfolio-rajeev--72.github.io-1b844b?style=flat-square&logo=googlechrome&logoColor=white)](https://rajeev-72.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rajeev%20Mangal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajeev-mangal-7a5b5a337/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Rajeev__72-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Rajeev_72/)
+[![Codolio](https://img.shields.io/badge/Codolio-Profile-4F46E5?style=flat-square)](https://codolio.com/profile/Rajeev_72)
+[![Email](https://img.shields.io/badge/Email-rajeevmangal1510%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rajeevmangal1510@gmail.com)
 
-## 🛠️ Tech Stack
+---
 
-### 💻 Languages
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+## About Me
+- Building end-to-end **AI/ML and web applications** with a focus on real-world usability.
+- Currently deepening **Machine Learning**, **Data Science**, and **Data Structures & Algorithms**.
+- Based in **Noida, Uttar Pradesh, India** — open to internships and entry-level opportunities.
+
+---
+
+## Featured Projects
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **[Sahi Pick](https://github.com/Rajeev-72/sahi-pick-ml)** | India-first food label analyzer with exact Nutri-Score 2023 calculation, lazy-loaded in-browser NOVA ML classifier, `INS`/`E` additive scanner, barcode scanning, and CI tests. | JavaScript · Python · scikit-learn | [Live Demo](https://sahi-pick-ml-ml.vercel.app/) · [Repo](https://github.com/Rajeev-72/sahi-pick-ml) |
+| **[Employee Attrition System](https://github.com/Rajeev-72/employee-attrition-system)** | Predicts employee churn using supervised machine learning models and data preprocessing. | Python · ML | [Repo](https://github.com/Rajeev-72/employee-attrition-system) |
+| **[Gold Price Prediction](https://github.com/Rajeev-72/Gold_price_prediction)** | Forecasts gold prices using regression and ML modeling pipelines. | Python · ML | [Repo](https://github.com/Rajeev-72/Gold_price_prediction) |
+| **[LeetCode Practice](https://github.com/Rajeev-72/LeetCode_question_practice)** | Structured solutions to coding interview and DSA problems. | Python · DSA | [Repo](https://github.com/Rajeev-72/LeetCode_question_practice) |
+
+---
+
+## Tech Stack
+
+**Languages**  
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### 🤖 AI / Data Science
-![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/-Deep%20Learning-FF6F00?style=flat-square&logo=pytorch&logoColor=white)
-![NLP](https://img.shields.io/badge/-NLP-8E44AD?style=flat-square&logo=spacy&logoColor=white)
-![RAG](https://img.shields.io/badge/-RAG-00BCD4?style=flat-square&logo=openai&logoColor=white)
-![Data Cleaning](https://img.shields.io/badge/-Data%20Cleaning-150458?style=flat-square&logo=pandas&logoColor=white)
+**AI / Data Science**  
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/-Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![NLP](https://img.shields.io/badge/-NLP-8E44AD?style=flat-square)
+![RAG](https://img.shields.io/badge/-RAG-00BCD4?style=flat-square)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-### 📚 CS Fundamentals
+**CS Fundamentals**  
 ![Data Structures](https://img.shields.io/badge/-Data%20Structures-00897B?style=flat-square&logo=leetcode&logoColor=white)
-![Operating System](https://img.shields.io/badge/-Operating%20System-0078D6?style=flat-square&logo=linux&logoColor=white)
+![Operating Systems](https://img.shields.io/badge/-Operating%20Systems-0078D6?style=flat-square&logo=linux&logoColor=white)
 
-## 📌 Featured Projects
-| Project | Description | Tech |
-|---|---|---|
-| [AI Product Platform](https://github.com/Rajeev-72/AI-powered-product-recommendation-comparison-and-customer-support-platform) | AI-powered e-commerce recommendation & support | JavaScript |
-| [Employee Attrition System](https://github.com/Rajeev-72/employee-attrition-system) | Predicts employee churn using ML | Python |
-| [Gold Price Prediction](https://github.com/Rajeev-72/Gold_price_prediction) | Forecasts gold prices using ML models | Python |
+---
 
-## 📊 GitHub Stats
-![Rajeev's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rajeev-72&show_icons=true&theme=radical)
+*Always open to feedback, collaborations, and interesting ML/software problems — feel free to reach out!*
